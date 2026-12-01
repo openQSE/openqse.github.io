@@ -1,3 +1,16 @@
+- title: "SCA 2027: 2nd openQSE BoF at SCA"
+  url: "/events/2027/sca-bof/"
+  year: "2027"
+  date: "2027-03-01"
+  date_label: "March 1–4, 2027 (conference dates; session time TBD)"
+  venue: "SupercomputingAsia 2027, Singapore"
+  event_type: "Proposed BoF"
+  summary: "A proposed community discussion on quantum-HPC integration and starting an openQSE Asia working group."
+  tags:
+    - SCA2027
+    - BoF
+    - Quantum-HPC
+
 - title: "IEEE QCE-2026: openQSE Workshop"
   url: "/events/2026/qce-workshop/"
   year: "2026"
