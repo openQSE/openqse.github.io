@@ -66,6 +66,22 @@
 }, 
  
 { 
+"title"    : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
+"desc"     : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
+"category" : "page", 
+"url"      : "/events/2027/sca-bof/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "2027 Events", 
+"desc"     : "2027 Events", 
+"category" : "page", 
+"url"      : "/events/2027/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
 "title"    : "Events", 
 "desc"     : "Events", 
 "category" : "page", 
