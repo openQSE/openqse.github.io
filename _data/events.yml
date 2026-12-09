@@ -1,3 +1,16 @@
+- title: "ISC 2027: Connecting Quantum–HPC Initiatives: From Landscape to Alignment"
+  url: "/events/2027/isc-workshop/"
+  year: "2027"
+  date: "2027-06-11"
+  date_label: "June 11, 2027 (ISC workshop day)"
+  venue: "ISC High Performance 2027, Hamburg, Germany"
+  event_type: "Proposed Workshop"
+  summary: "A proposed working session to map quantum–HPC initiatives and identify practical opportunities for coordination through short presentations and facilitated breakouts."
+  tags:
+    - ISC2027
+    - Workshop
+    - Quantum-HPC
+
 - title: "SCA 2027: 2nd openQSE BoF at SCA"
   url: "/events/2027/sca-bof/"
   year: "2027"
