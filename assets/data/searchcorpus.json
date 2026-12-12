@@ -18,10 +18,50 @@
 }, 
  
 { 
+"title"    : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
+"desc"     : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
+"category" : "page", 
+"url"      : "/events/2027/sca-bof/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
+"desc"     : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
+"category" : "page", 
+"url"      : "/events/2027/isc-workshop/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "2027 Events", 
+"desc"     : "2027 Events", 
+"category" : "page", 
+"url"      : "/events/2027/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
 "title"    : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
 "desc"     : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
 "category" : "page", 
 "url"      : "/events/2026/sc-bof/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "SC26 Panel: Beyond the Add-On: Absorbing Quantum Into the HPC Ecosystem", 
+"desc"     : "SC26 Panel: Beyond the Add-On: Absorbing Quantum Into the HPC Ecosystem", 
+"category" : "page", 
+"url"      : "/events/2026/sc-panel/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "OpenQSE: An Open Ecosystem for Quantum-HPC Software", 
+"desc"     : "OpenQSE: An Open Ecosystem for Quantum-HPC Software", 
+"category" : "page", 
+"url"      : "/events/2026/qce-bof/", 
 "date"     : "January 1, 1970" 
 }, 
  
@@ -42,50 +82,10 @@
 }, 
  
 { 
-"title"    : "OpenQSE: An Open Ecosystem for Quantum-HPC Software", 
-"desc"     : "OpenQSE: An Open Ecosystem for Quantum-HPC Software", 
-"category" : "page", 
-"url"      : "/events/2026/qce-bof/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
-"title"    : "SC26 Panel: Beyond the Add-On: Absorbing Quantum Into the HPC Ecosystem", 
-"desc"     : "SC26 Panel: Beyond the Add-On: Absorbing Quantum Into the HPC Ecosystem", 
-"category" : "page", 
-"url"      : "/events/2026/sc-panel/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
 "title"    : "2026 Events", 
 "desc"     : "2026 Events", 
 "category" : "page", 
 "url"      : "/events/2026/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
-"title"    : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
-"desc"     : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
-"category" : "page", 
-"url"      : "/events/2027/isc-workshop/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
-"title"    : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
-"desc"     : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
-"category" : "page", 
-"url"      : "/events/2027/sca-bof/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
-"title"    : "2027 Events", 
-"desc"     : "2027 Events", 
-"category" : "page", 
-"url"      : "/events/2027/", 
 "date"     : "January 1, 1970" 
 }, 
  
