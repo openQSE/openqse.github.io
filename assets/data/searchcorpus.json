@@ -10,22 +10,6 @@
 }, 
  
 { 
-"title"    : "", 
-"desc"     : "", 
-"category" : "page", 
-"url"      : "/workshops/QCE2026/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
-"title"    : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
-"desc"     : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
-"category" : "page", 
-"url"      : "/events/2026/sc-bof/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
 "title"    : "SC26 openQSE Demonstration", 
 "desc"     : "SC26 openQSE Demonstration", 
 "category" : "page", 
@@ -58,6 +42,14 @@
 }, 
  
 { 
+"title"    : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
+"desc"     : "SC26 BoF: OpenQSE: Building an Open Quantum-HPC Software Ecosystem", 
+"category" : "page", 
+"url"      : "/events/2026/sc-bof/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
 "title"    : "2026 Events", 
 "desc"     : "2026 Events", 
 "category" : "page", 
@@ -66,18 +58,18 @@
 }, 
  
 { 
-"title"    : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
-"desc"     : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
-"category" : "page", 
-"url"      : "/events/2027/isc-workshop/", 
-"date"     : "January 1, 1970" 
-}, 
- 
-{ 
 "title"    : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
 "desc"     : "2nd openQSE BoF at SCA: Building Bridges with Asia-Pacific", 
 "category" : "page", 
 "url"      : "/events/2027/sca-bof/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
+"desc"     : "Connecting Quantum–HPC Initiatives: From Landscape to Alignment", 
+"category" : "page", 
+"url"      : "/events/2027/isc-workshop/", 
 "date"     : "January 1, 1970" 
 }, 
  
@@ -94,6 +86,14 @@
 "desc"     : "Events", 
 "category" : "page", 
 "url"      : "/events/", 
+"date"     : "January 1, 1970" 
+}, 
+ 
+{ 
+"title"    : "", 
+"desc"     : "", 
+"category" : "page", 
+"url"      : "/workshops/QCE2026/", 
 "date"     : "January 1, 1970" 
 }, 
  
